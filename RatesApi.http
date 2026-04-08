@@ -1,0 +1,6 @@
+@RatesApi_HostAddress = http://localhost:5080
+
+GET {{RatesApi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
